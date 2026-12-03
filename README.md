@@ -7,6 +7,9 @@ iSee is a campus-focused missed connections web application designed to help peo
 
 The application combines a responsive React interface with an Express API and PostgreSQL database. It supports anonymous and account-associated posts, community interactions, and content moderation capabilities.
 
+**Live Demo on Netlify ♡**
+https://isee-missed-connections.netlify.app/
+
 ## Table of Contents
 
 - [Overview](#overview)
